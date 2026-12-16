@@ -13,19 +13,71 @@ body {
     line-height: 1.6;
 }
 
-/* En-tête */
+/* Corps de la page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* En-tête transparent */
 header {
-    background-color: #14213d;
+    background-color: rgba(20, 33, 61, 0.75);
     color: white;
     text-align: center;
     padding: 40px 20px;
+    backdrop-filter: blur(10px);
 }
 
-/* Photo de profil */
+/* Photo */
 header img {
     width: 150px;
     height: 150px;
     border-radius: 50%;
     object-fit: cover;
     margin-top: 20px;
+}
+
+/* Menu transparent */
+nav {
+    background-color: rgba(29, 53, 87, 0.65);
+    padding: 15px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}   
+
+/* Sections du portfolio */
+section {
+    background-color: rgba(255, 255, 255, 0.85);
+    margin: 30px auto;
+    padding: 30px;
+    width: 85%;
+    max-width: 1000px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Titres des sections */
+section h2 {
+    color: #1d3557;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #fca311;
+    padding-bottom: 10px;
+}
+
+/* Sous-titres */
+section h3 {
+    color: #457b9d;
+    margin-top: 15px;
+}
+
+/* Listes */
+section ul {
+    padding-left: 25px;
+}
+
+/* Paragraphes */
+section p {
+    margin-bottom: 10px;
 }

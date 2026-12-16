@@ -81,3 +81,36 @@ section ul {
 section p {
     margin-bottom: 10px;
 }
+/* Blocs de formation */
+.formation {
+    background-color: rgba(230, 240, 250, 0.7);
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 4px solid #fca311;
+    border-radius: 8px;
+}
+
+/* Pied de page */
+footer {
+    background-color: rgba(20, 33, 61, 0.75);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+/* Adaptation aux petits écrans */
+@media screen and (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        width: 92%;
+        padding: 20px;
+    }
+
+    header {
+        padding: 30px 15px;
+    }
+}
